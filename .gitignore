@@ -1,0 +1,47 @@
+# ============================================================
+# .gitignore — files Git should never track
+# ============================================================
+
+# --- Python virtual environment ---
+# Like node_modules/ — never commit this
+venv/
+.venv/
+env/
+ENV/
+
+# --- API Keys — NEVER commit this ---
+.env
+
+# --- Python compiled files (auto-generated) ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pycache
+
+# --- Generated reports ---
+output/
+
+# --- Debug scripts (temporary) ---
+debug_sources.py
+debug_steps.py
+
+# --- OS files ---
+.DS_Store           # Mac
+Thumbs.db           # Windows
+desktop.ini         # Windows
+
+# --- IDE / Editor files ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Test artifacts ---
+.pytest_cache/
+.coverage
+htmlcov/

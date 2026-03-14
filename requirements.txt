@@ -1,0 +1,31 @@
+# ============================================================
+# requirements.txt
+# Install with: pip install -r requirements.txt
+#
+# NOTE: Version pins here are important — LangChain packages
+# must be compatible with each other. Mixing versions causes
+# the exact "ModuleNotFoundError: No module langchain_core.memory"
+# error you saw. These versions are tested and work together.
+# ============================================================
+
+# LangChain core — the brain
+langchain==0.3.25
+langchain-core==0.3.58
+
+# Gemini provider (cloud, free tier)
+langchain-google-genai==2.1.4
+
+# Ollama provider (local, completely free)
+langchain-ollama==0.3.2
+
+# Community tools — includes Tavily search
+langchain-community==0.3.23
+
+# Tavily web search API
+tavily-python==0.5.1
+
+# Loads .env file
+python-dotenv==1.1.0
+
+# Data validation (used internally by LangChain)
+pydantic>=2.11.3
